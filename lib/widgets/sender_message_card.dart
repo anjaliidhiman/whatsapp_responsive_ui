@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:whatsapp_responsive_ui/utils/colors.dart';
-import 'package:whatsapp_responsive_ui/utils/info.dart';
 
 class SenderMessageCard extends StatelessWidget {
   final String message;

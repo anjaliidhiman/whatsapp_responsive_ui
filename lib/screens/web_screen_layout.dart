@@ -5,6 +5,7 @@ import 'package:whatsapp_responsive_ui/widgets/users_list.dart';
 import 'package:whatsapp_responsive_ui/widgets/web_chat_app_bar.dart';
 import 'package:whatsapp_responsive_ui/widgets/web_profile_bar.dart';
 import 'package:whatsapp_responsive_ui/widgets/web_search_bar.dart';
+import 'package:whatsapp_responsive_ui/widgets/web_search_input.dart';
 
 class WebScreenLayout extends StatelessWidget {
   const WebScreenLayout({super.key});
@@ -19,7 +20,7 @@ class WebScreenLayout extends StatelessWidget {
             child: Column(
               children: [
                 WebProfileBar(),
-                WebSearchBar(),
+                WebSearchBar(text: 'Search or start new chat'),
                 SizedBox(width: 370, child: UsersList()),
               ],
             ),
@@ -38,6 +39,7 @@ class WebScreenLayout extends StatelessWidget {
                 children: [
                   WebChatAppBar(),
                   Expanded(child: ChatMessagesList()),
+                  WebSearchInputBar(),
                 ],
               ),
             ),

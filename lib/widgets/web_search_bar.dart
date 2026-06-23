@@ -2,7 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:whatsapp_responsive_ui/utils/colors.dart';
 
 class WebSearchBar extends StatelessWidget {
-  const WebSearchBar({super.key});
+  final String text;
+  final bool isShowSearchIcon;
+  const WebSearchBar({
+    super.key,
+    required this.text,
+    this.isShowSearchIcon = true,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +24,7 @@ class WebSearchBar extends StatelessWidget {
       width: 370,
       child: TextFormField(
         decoration: InputDecoration(
-          hintText: 'Search or start new chat',
+          hintText: text,
           hintStyle: TextStyle(fontSize: 15),
           border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(50),
@@ -26,7 +32,7 @@ class WebSearchBar extends StatelessWidget {
           ),
           fillColor: AppColors.searchBarColor,
           filled: true,
-          prefixIcon: Icon(Icons.search, size: 20),
+          prefixIcon: isShowSearchIcon ? Icon(Icons.search, size: 20) : null,
         ),
       ),
     );
