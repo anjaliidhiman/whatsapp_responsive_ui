@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:whatsapp_responsive_ui/widgets/chat_messages_list.dart';
 
 import 'package:whatsapp_responsive_ui/widgets/users_list.dart';
 import 'package:whatsapp_responsive_ui/widgets/web_chat_app_bar.dart';
@@ -33,7 +34,12 @@ class WebScreenLayout extends StatelessWidget {
                 ),
               ),
 
-              child: Column(children: [WebChatAppBar()]),
+              child: Column(
+                children: [
+                  WebChatAppBar(),
+                  Expanded(child: ChatMessagesList()),
+                ],
+              ),
             ),
           ),
         ],
